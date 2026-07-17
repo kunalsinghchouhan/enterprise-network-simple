@@ -3,7 +3,7 @@ A Cisco Packet Tracer lab demonstrating IPv4 subnetting, static IP addressing, a
 
 # Enterprise Networking — Simple Router & Switch Lab
 
-## Project Overview
+## Project Overview 
 
 This project demonstrates the design and implementation of a small enterprise network using Cisco Packet Tracer.
 
