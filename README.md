@@ -156,6 +156,14 @@ Router interfaces were verified to be operational and configured with the correc
 
 
 ---
+## Project Files
+
+The Cisco Packet Tracer project file is included in this repository:
+
+- `[enterprise-network-simple.zip](https://github.com/user-attachments/files/31254965/enterprise-network-simple.zip)'
+
+You can download and open it using Cisco Packet Tracer.
+
 
 ## What I Learned
 
